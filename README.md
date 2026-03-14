@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🧑🏽‍🎓 Computer Engineering student at Thadomal Shahani Engineering College  <br>📊 Also pursuing the BS in Data Science from IIT Madras  <br><br>🔭 I like building small experiments and trying out new ideas in tech.<br><br>🤝 Open to collaborating on hackathons, interesting projects, and slightly chaotic tech ideas.<br><br>🌱 Currently exploring different areas of technology, learning competitive programming, and figuring out what really excites me.<br><br>💻 LANGUAGES: C, Python, JavaScript  <br>🌐 WEB: HTML, CSS, Tailwind  <br>⚙️ TOOLS: Git, GitHub, Figma, GitHub Pages
 
 
